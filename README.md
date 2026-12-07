@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** |Ajay Karthick | **Reg. No.:** |212225230007 |
+| **Name:** |Ajay Karthick R| **Reg. No.:** |212225230007 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** |26OD2248 |
+| **Date:** |3-11-26 | **Batch / Section:** |26OD2248 |
 
 ---
 
